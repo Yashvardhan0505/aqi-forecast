@@ -1,6 +1,6 @@
 {
   "city": "Jaipur",
-  "generated_at": "2026-12-06T18:02+05:30",
+  "generated_at": "2026-12-07T19:37+05:30",
   "latest_measurement": {
     "date": "2026-12-05",
     "pm25": 81.3,
@@ -10,18 +10,8 @@
   },
   "forecast": [
     {
-      "date": "2026-12-06",
-      "label": "Today",
-      "horizon": 1,
-      "pm25": 80.8,
-      "lo": 68.9,
-      "hi": 94.7,
-      "aqi": 169,
-      "category": "Moderately polluted"
-    },
-    {
       "date": "2026-12-07",
-      "label": "Tomorrow",
+      "label": "Today",
       "horizon": 2,
       "pm25": 87.6,
       "lo": 75.0,
@@ -31,7 +21,7 @@
     },
     {
       "date": "2026-12-08",
-      "label": "Tue, 8 Dec",
+      "label": "Tomorrow",
       "horizon": 3,
       "pm25": 84.7,
       "lo": 73.4,
