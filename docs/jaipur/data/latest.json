@@ -1,6 +1,6 @@
 {
   "city": "Jaipur",
-  "generated_at": "2026-12-25T16:30+05:30",
+  "generated_at": "2026-12-26T16:03+05:30",
   "latest_measurement": {
     "date": "2026-12-23",
     "pm25": 103.5,
@@ -10,18 +10,8 @@
   },
   "forecast": [
     {
-      "date": "2026-12-25",
-      "label": "Today",
-      "horizon": 2,
-      "pm25": 84.4,
-      "lo": 73.0,
-      "hi": 126.1,
-      "aqi": 181,
-      "category": "Moderately polluted"
-    },
-    {
       "date": "2026-12-26",
-      "label": "Tomorrow",
+      "label": "Today",
       "horizon": 3,
       "pm25": 84.3,
       "lo": 72.6,
@@ -34,22 +24,22 @@
     "live_last_30_days": [
       {
         "horizon": 1,
-        "n": 19,
-        "mae_model": 7.93684210526316,
-        "rmse_model": 9.956642849982384,
-        "bias_model": -0.010526315789474583,
-        "category_hit_model": 0.7368421052631579,
-        "mae_persistence": 6.468421052631581,
-        "rmse_persistence": 8.25204918729122,
-        "bias_persistence": -2.1315789473684235,
-        "category_hit_persistence": 0.7894736842105263,
-        "mae_last_week": 15.247368421052634,
-        "rmse_last_week": 20.91913000103016,
-        "bias_last_week": -2.300000000000001,
-        "category_hit_last_week": 0.6842105263157895,
-        "skill_vs_persistence": -0.22701383238405204,
-        "skill_vs_last_week": 0.4794615119088712,
-        "interval_coverage": 0.8947368421052632
+        "n": 18,
+        "mae_model": 8.177777777777782,
+        "rmse_model": 10.194224944654806,
+        "bias_model": -0.21111111111111175,
+        "category_hit_model": 0.7222222222222222,
+        "mae_persistence": 6.816666666666669,
+        "rmse_persistence": 8.478043537410162,
+        "bias_persistence": -2.2611111111111133,
+        "category_hit_persistence": 0.7777777777777778,
+        "mae_last_week": 15.083333333333334,
+        "rmse_last_week": 21.05990133985543,
+        "bias_last_week": -1.4166666666666679,
+        "category_hit_last_week": 0.6666666666666666,
+        "skill_vs_persistence": -0.19967400162999205,
+        "skill_vs_last_week": 0.45782688766114155,
+        "interval_coverage": 0.8888888888888888
       },
       {
         "horizon": 2,
