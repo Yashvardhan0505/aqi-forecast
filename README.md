@@ -6,6 +6,7 @@ A PM2.5 and AQI forecast for the next three days for Jaipur, Delhi and Mumbai (o
 
 [![Daily forecast](https://github.com/Yashvardhan0505/aqi-forecast/actions/workflows/daily.yml/badge.svg)](https://github.com/Yashvardhan0505/aqi-forecast/actions/workflows/daily.yml)
 [![Tests](https://github.com/Yashvardhan0505/aqi-forecast/actions/workflows/tests.yml/badge.svg)](https://github.com/Yashvardhan0505/aqi-forecast/actions/workflows/tests.yml)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=india-pm25-stations)
 
 ![The forecast page](assets/demo-page.png)
 <sub>Screenshot from the offline demo, which uses synthetic data. The live page above shows real forecasts.</sub>
